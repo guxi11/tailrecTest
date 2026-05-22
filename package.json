@@ -1,0 +1,18 @@
+{
+  "name": "tailrec-bench",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "bench": "node src/run.js",
+    "bench:control": "node src/run.js --mode control",
+    "bench:speckit": "node src/run.js --mode speckit",
+    "bench:tailrec": "node src/run.js --mode tailrec",
+    "eval": "node src/eval.js",
+    "report": "node src/report.js"
+  },
+  "dependencies": {
+    "yaml": "^2.4.0",
+    "chalk": "^5.3.0",
+    "execa": "^9.0.0"
+  }
+}
