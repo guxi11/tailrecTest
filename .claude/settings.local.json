@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node *)",
+      "Bash(ln -s ../tailrec/dist/cli.js ./tailrec)"
+    ]
+  }
+}

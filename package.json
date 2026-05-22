@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "bench": "node src/run.js",
-    "bench:control": "node src/run.js --mode control",
-    "bench:speckit": "node src/run.js --mode speckit",
-    "bench:tailrec": "node src/run.js --mode tailrec",
+    "bench": "node src/run.js --backend claude-internal --tailrecBin ./tailrec",
+    "bench:control": "node src/run.js --mode control --backend claude-internal",
+    "bench:speckit": "node src/run.js --mode speckit --backend claude-internal",
+    "bench:tailrec": "node src/run.js --mode tailrec --backend claude-internal --tailrecBin ./tailrec",
     "eval": "node src/eval.js",
     "report": "node src/report.js"
   },
